@@ -1,4 +1,4 @@
-# CHAMP HPL Streamlit App — User Guide
+# Streamlit App — User Guide
 
 This guide walks staff through the Streamlit UI for uploading and managing test data. No coding is required—just follow the steps below.
 
