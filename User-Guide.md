@@ -107,7 +107,7 @@ Always log out when finished, especially on shared computers.
 
 ---
 
-## 10## # ### . Common Issues
+## 10. Common Issues
 
 - **Upload Fails**: Ensure the file is Excel format and not corrupted.  
 - **Session Reset on Refresh**: If you get logged out, simply log in again. For persistent login issues, clear your browser cache.  
