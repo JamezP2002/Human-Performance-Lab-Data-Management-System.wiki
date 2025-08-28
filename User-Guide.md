@@ -6,7 +6,7 @@ This guide walks staff through the Streamlit UI for uploading and managing test 
 
 ## 1. Access the App
 
-1. Open the provided URL in your web browser (e.g., `https://your-streamlit-url`).
+1. Open the provided URL in your web browser (e.g., [https://human-performance-lab-data-management-system.streamlit.app/](https://human-performance-lab-data-management-system.streamlit.app/)).
 2. You should see a login screen.
 
 ---
